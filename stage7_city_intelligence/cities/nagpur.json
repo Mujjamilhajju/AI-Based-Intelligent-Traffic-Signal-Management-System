@@ -1,0 +1,109 @@
+{
+  "city_id": "nagpur",
+  "name": "Nagpur",
+  "state": "Maharashtra",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 21.1458,
+    "lon": 79.088155
+  },
+  "bounding_box": {
+    "min_lat": 21.03,
+    "min_lon": 78.96,
+    "max_lat": 21.25,
+    "max_lon": 79.2
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "nag_seg_01",
+      "name": "Wardha Road Arterial",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 21.1095,
+          "lon": 79.0682
+        },
+        "end": {
+          "lat": 21.062,
+          "lon": 79.055
+        }
+      }
+    },
+    {
+      "segment_id": "nag_seg_02",
+      "name": "Amravati Road Corridor",
+      "road_type": "highway",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 21.1438,
+          "lon": 79.0792
+        },
+        "end": {
+          "lat": 21.155,
+          "lon": 79.025
+        }
+      }
+    },
+    {
+      "segment_id": "nag_seg_03",
+      "name": "Outer Ring Road Nagpur",
+      "road_type": "expressway",
+      "speed_limit_kmh": 80,
+      "coordinates": {
+        "start": {
+          "lat": 21.185,
+          "lon": 79.135
+        },
+        "end": {
+          "lat": 21.112,
+          "lon": 79.145
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "nag_zero_mile",
+      "name": "Zero Mile Stone Junction",
+      "lat": 21.1498,
+      "lon": 79.0806,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "nag_variety_square",
+      "name": "Variety Square Sitabuldi",
+      "lat": 21.1438,
+      "lon": 79.0792,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "nag_chatrapati",
+      "name": "Chatrapati Square Wardha Road",
+      "lat": 21.1095,
+      "lon": 79.0682,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

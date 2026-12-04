@@ -1,0 +1,109 @@
+{
+  "city_id": "kolkata",
+  "name": "Kolkata",
+  "state": "West Bengal",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 22.572646,
+    "lon": 88.363895
+  },
+  "bounding_box": {
+    "min_lat": 22.4,
+    "min_lon": 88.25,
+    "max_lat": 22.7,
+    "max_lon": 88.5
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "kol_seg_01",
+      "name": "Eastern Metropolitan (EM) Bypass",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 22.5392,
+          "lon": 88.3968
+        },
+        "end": {
+          "lat": 22.482,
+          "lon": 88.391
+        }
+      }
+    },
+    {
+      "segment_id": "kol_seg_02",
+      "name": "Maa Flyover Corridor",
+      "road_type": "expressway",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 22.5435,
+          "lon": 88.3686
+        },
+        "end": {
+          "lat": 22.541,
+          "lon": 88.395
+        }
+      }
+    },
+    {
+      "segment_id": "kol_seg_03",
+      "name": "VIP Road Kankurgachi to Airport",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 22.595,
+          "lon": 88.402
+        },
+        "end": {
+          "lat": 22.645,
+          "lon": 88.435
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "kol_park_circus",
+      "name": "Park Circus 7-Point Crossing",
+      "lat": 22.5435,
+      "lon": 88.3686,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "kol_science_city",
+      "name": "Science City Crossing EM Bypass",
+      "lat": 22.5392,
+      "lon": 88.3968,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "kol_shyambazar",
+      "name": "Shyambazar 5-Point Crossing",
+      "lat": 22.6022,
+      "lon": 88.3718,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

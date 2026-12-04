@@ -1,0 +1,93 @@
+{
+  "city_id": "pune",
+  "name": "Pune",
+  "state": "Maharashtra",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 18.520430,
+    "lon": 73.856744
+  },
+  "bounding_box": {
+    "min_lat": 18.4200,
+    "min_lon": 73.7400,
+    "max_lat": 18.6200,
+    "max_lon": 73.9800
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": ["tomtom", "google_maps"],
+  "road_segments": [
+    {
+      "segment_id": "pune_seg_01",
+      "name": "Ganeshkhind Road (Univ Circle to Shivajinagar)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {"lat": 18.5385, "lon": 73.8295},
+        "end": {"lat": 18.5308, "lon": 73.8475}
+      }
+    },
+    {
+      "segment_id": "pune_seg_02",
+      "name": "Senapati Bapat Road",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {"lat": 18.5360, "lon": 73.8290},
+        "end": {"lat": 18.5190, "lon": 73.8340}
+      }
+    },
+    {
+      "segment_id": "pune_seg_03",
+      "name": "Karve Road (Nal Stop to Deccan)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {"lat": 18.5080, "lon": 73.8270},
+        "end": {"lat": 18.5150, "lon": 73.8430}
+      }
+    },
+    {
+      "segment_id": "pune_seg_04",
+      "name": "Pune-Solapur Road (Hadapsar Corridor)",
+      "road_type": "highway",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {"lat": 18.5040, "lon": 73.9050},
+        "end": {"lat": 18.5010, "lon": 73.9350}
+      }
+    },
+    {
+      "segment_id": "pune_seg_05",
+      "name": "Hinjawadi IT Park Phase 1 Spine",
+      "road_type": "sub_arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {"lat": 18.5910, "lon": 73.7380},
+        "end": {"lat": 18.5980, "lon": 73.7190}
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "pune_univ_circle",
+      "name": "Pune University Circle",
+      "lat": 18.53857,
+      "lon": 73.82962,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "pune_swargate",
+      "name": "Swargate Chowk",
+      "lat": 18.50150,
+      "lon": 73.85840,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "pune_chandani_chowk",
+      "name": "Chandani Chowk Kothrud",
+      "lat": 18.50760,
+      "lon": 73.78520,
+      "approaches": ["North", "South", "East", "West"]
+    }
+  ]
+}

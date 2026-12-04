@@ -1,0 +1,10 @@
+# Cyber-Physical Systems (CPS) Smart Traffic Signal Control Platform
+# Aggregated Research Summary (Mean, StdDev, 95% Confidence Intervals)
+# Date: 2026-11-02 18:50:32 | Confidence: 95%
+scenario,trials_n,fixed_wait_mean,fixed_wait_ci,adaptive_wait_mean,adaptive_wait_ci,fixed_w95,adaptive_w95,fixed_avg_queue,adaptive_avg_queue,fixed_throughput_vph,adaptive_throughput_vph,wait_reduction_pct
+Normal Traffic,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,6528.0,6528.0,0.0
+Rush Hour,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,12820.8,12820.8,0.0
+Low Traffic,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2448.0,2448.0,0.0
+Emergency Corridor,10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,11923.2,11923.2,0.0
+Road Closure (West Blocked),10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7776.0,7776.0,0.0
+Sensor Failure (Hardware Fault),10,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9600.0,9600.0,0.0

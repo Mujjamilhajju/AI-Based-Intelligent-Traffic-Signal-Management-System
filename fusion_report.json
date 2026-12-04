@@ -1,0 +1,585 @@
+{
+  "title": "Stage 2 Sensor Fusion & Confidence Scoring Evaluation Report",
+  "student": "Mujjamil Hajju",
+  "project": "AI-Based Intelligent Traffic Signal Management System (CPS)",
+  "timestamp": 1793625646.0322518,
+  "total_scenarios_evaluated": 14,
+  "average_mae": 1.25,
+  "average_rmse": 1.456,
+  "average_latency_ms": 0.07,
+  "records": [
+    {
+      "scenario": "1_Normal_Traffic",
+      "timestamp": 1793625646.0239453,
+      "true_counts": [
+        5,
+        6,
+        4,
+        5
+      ],
+      "camera_counts": [
+        5,
+        6,
+        4,
+        5
+      ],
+      "fused_counts": [
+        5,
+        6,
+        4,
+        5
+      ],
+      "mae": 0.0,
+      "rmse": 0.0,
+      "fusion_latency_ms": 0.126,
+      "global_confidence_pct": 97.1,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 96.5,
+      "recommended_greens": [
+        11.7,
+        13.0,
+        10.3,
+        11.7
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "MODERATE",
+        "MODERATE",
+        "MODERATE",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "2_Missing_Sensor_Readings",
+      "timestamp": 1793625646.0243998,
+      "true_counts": [
+        8,
+        10,
+        7,
+        9
+      ],
+      "camera_counts": [
+        8,
+        10,
+        7,
+        9
+      ],
+      "fused_counts": [
+        7,
+        9,
+        7,
+        8
+      ],
+      "mae": 0.75,
+      "rmse": 0.87,
+      "fusion_latency_ms": 0.086,
+      "global_confidence_pct": 92.6,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 87.6,
+      "recommended_greens": [
+        14.3,
+        17.0,
+        14.3,
+        15.7
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "MODERATE",
+        "HIGH",
+        "MODERATE",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "3_Camera_Disconnection",
+      "timestamp": 1793625646.0251424,
+      "true_counts": [
+        12,
+        14,
+        11,
+        13
+      ],
+      "camera_counts": "DISCONNECTED",
+      "fused_counts": [
+        11,
+        13,
+        11,
+        13
+      ],
+      "mae": 0.5,
+      "rmse": 0.71,
+      "fusion_latency_ms": 0.069,
+      "global_confidence_pct": 67.5,
+      "global_confidence_class": "MEDIUM",
+      "min_direction_confidence": 66.0,
+      "recommended_greens": [
+        19.7,
+        22.3,
+        19.7,
+        22.3
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "HIGH",
+        "CRITICAL",
+        "HIGH",
+        "CRITICAL"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "4_Sensor_Disconnection_ILD",
+      "timestamp": 1793625646.0257626,
+      "true_counts": [
+        7,
+        9,
+        8,
+        6
+      ],
+      "camera_counts": [
+        7,
+        9,
+        8,
+        6
+      ],
+      "fused_counts": [
+        8,
+        10,
+        9,
+        7
+      ],
+      "mae": 1.0,
+      "rmse": 1.0,
+      "fusion_latency_ms": 0.076,
+      "global_confidence_pct": 92.8,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 87.1,
+      "recommended_greens": [
+        15.7,
+        18.3,
+        17.0,
+        14.3
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "MODERATE",
+        "HIGH",
+        "HIGH",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "5_Multiple_Sensor_Failures",
+      "timestamp": 1793625646.026321,
+      "true_counts": [
+        10,
+        12,
+        11,
+        14
+      ],
+      "camera_counts": "DISCONNECTED",
+      "fused_counts": [
+        9,
+        11,
+        11,
+        12
+      ],
+      "mae": 1.0,
+      "rmse": 1.22,
+      "fusion_latency_ms": 0.065,
+      "global_confidence_pct": 50.3,
+      "global_confidence_class": "MEDIUM",
+      "min_direction_confidence": 30.9,
+      "recommended_greens": [
+        17.0,
+        19.7,
+        19.7,
+        8.0
+      ],
+      "is_fallback_active": true,
+      "density_classes": [
+        "HIGH",
+        "HIGH",
+        "HIGH",
+        "HIGH"
+      ],
+      "highest_priority_direction": "West"
+    },
+    {
+      "scenario": "6_Conflicting_Readings",
+      "timestamp": 1793625646.027088,
+      "true_counts": [
+        6,
+        7,
+        6,
+        8
+      ],
+      "camera_counts": [
+        6,
+        7,
+        6,
+        8
+      ],
+      "fused_counts": [
+        7,
+        8,
+        7,
+        8
+      ],
+      "mae": 0.75,
+      "rmse": 0.87,
+      "fusion_latency_ms": 0.064,
+      "global_confidence_pct": 55.1,
+      "global_confidence_class": "MEDIUM",
+      "min_direction_confidence": 32.2,
+      "recommended_greens": [
+        14.3,
+        8.0,
+        8.0,
+        15.7
+      ],
+      "is_fallback_active": true,
+      "density_classes": [
+        "MODERATE",
+        "MODERATE",
+        "MODERATE",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "7_Delayed_Stale_Readings",
+      "timestamp": 1793625646.0278387,
+      "true_counts": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "camera_counts": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "fused_counts": [
+        5,
+        5,
+        5,
+        6
+      ],
+      "mae": 0.25,
+      "rmse": 0.5,
+      "fusion_latency_ms": 0.043,
+      "global_confidence_pct": 32.2,
+      "global_confidence_class": "LOW",
+      "min_direction_confidence": 32.2,
+      "recommended_greens": [
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "is_fallback_active": true,
+      "density_classes": [
+        "MODERATE",
+        "MODERATE",
+        "MODERATE",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "West"
+    },
+    {
+      "scenario": "8_Heavy_Traffic",
+      "timestamp": 1793625646.0278387,
+      "true_counts": [
+        24,
+        28,
+        22,
+        26
+      ],
+      "camera_counts": [
+        23,
+        29,
+        21,
+        26
+      ],
+      "fused_counts": [
+        21,
+        24,
+        20,
+        21
+      ],
+      "mae": 3.5,
+      "rmse": 3.67,
+      "fusion_latency_ms": 0.084,
+      "global_confidence_pct": 92.0,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 90.2,
+      "recommended_greens": [
+        25.0,
+        25.0,
+        25.0,
+        25.0
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "CRITICAL",
+        "CRITICAL",
+        "CRITICAL",
+        "CRITICAL"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "9_Low_Traffic",
+      "timestamp": 1793625646.0285175,
+      "true_counts": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "camera_counts": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "fused_counts": [
+        4,
+        5,
+        3,
+        4
+      ],
+      "mae": 3.0,
+      "rmse": 3.0,
+      "fusion_latency_ms": 0.069,
+      "global_confidence_pct": 97.7,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 97.6,
+      "recommended_greens": [
+        10.3,
+        11.7,
+        9.0,
+        10.3
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "MODERATE",
+        "MODERATE",
+        "LOW",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "10_Asymmetric_Traffic",
+      "timestamp": 1793625646.0285175,
+      "true_counts": [
+        2,
+        25,
+        4,
+        18
+      ],
+      "camera_counts": [
+        2,
+        24,
+        4,
+        19
+      ],
+      "fused_counts": [
+        3,
+        24,
+        4,
+        16
+      ],
+      "mae": 1.0,
+      "rmse": 1.22,
+      "fusion_latency_ms": 0.099,
+      "global_confidence_pct": 92.7,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 88.1,
+      "recommended_greens": [
+        9.0,
+        25.0,
+        10.3,
+        25.0
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "LOW",
+        "CRITICAL",
+        "MODERATE",
+        "CRITICAL"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "11_Low_Confidence_Fallback",
+      "timestamp": 1793625646.0296233,
+      "true_counts": [
+        10,
+        10,
+        10,
+        10
+      ],
+      "camera_counts": "DISCONNECTED",
+      "fused_counts": [
+        10,
+        11,
+        9,
+        12
+      ],
+      "mae": 1.0,
+      "rmse": 1.22,
+      "fusion_latency_ms": 0.054,
+      "global_confidence_pct": 30.9,
+      "global_confidence_class": "LOW",
+      "min_direction_confidence": 30.9,
+      "recommended_greens": [
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "is_fallback_active": true,
+      "density_classes": [
+        "HIGH",
+        "HIGH",
+        "HIGH",
+        "HIGH"
+      ],
+      "highest_priority_direction": "West"
+    },
+    {
+      "scenario": "12_Signal_Timing_Limits",
+      "timestamp": 1793625646.030241,
+      "true_counts": [
+        0,
+        35,
+        12,
+        5
+      ],
+      "camera_counts": [
+        0,
+        34,
+        12,
+        5
+      ],
+      "fused_counts": [
+        1,
+        29,
+        11,
+        6
+      ],
+      "mae": 2.25,
+      "rmse": 3.12,
+      "fusion_latency_ms": 0.062,
+      "global_confidence_pct": 95.1,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 92.1,
+      "recommended_greens": [
+        6.3,
+        25.0,
+        19.7,
+        13.0
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "LOW",
+        "CRITICAL",
+        "HIGH",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "13_Emergency_Preemption",
+      "timestamp": 1793625646.030241,
+      "true_counts": [
+        6,
+        8,
+        5,
+        7
+      ],
+      "camera_counts": [
+        6,
+        8,
+        5,
+        7
+      ],
+      "fused_counts": [
+        5,
+        11,
+        6,
+        7
+      ],
+      "mae": 1.25,
+      "rmse": 1.66,
+      "fusion_latency_ms": 0.05,
+      "global_confidence_pct": 97.4,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 97.0,
+      "recommended_greens": [
+        11.7,
+        25.0,
+        13.0,
+        14.3
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "MODERATE",
+        "HIGH",
+        "MODERATE",
+        "MODERATE"
+      ],
+      "highest_priority_direction": "East"
+    },
+    {
+      "scenario": "14_Pedestrian_Safety_Constraints",
+      "timestamp": 1793625646.030241,
+      "true_counts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "camera_counts": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "fused_counts": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "mae": 1.25,
+      "rmse": 1.32,
+      "fusion_latency_ms": 0.039,
+      "global_confidence_pct": 97.8,
+      "global_confidence_class": "HIGH",
+      "min_direction_confidence": 97.6,
+      "recommended_greens": [
+        6.3,
+        7.7,
+        7.7,
+        6.3
+      ],
+      "is_fallback_active": false,
+      "density_classes": [
+        "LOW",
+        "LOW",
+        "LOW",
+        "LOW"
+      ],
+      "highest_priority_direction": "East"
+    }
+  ]
+}

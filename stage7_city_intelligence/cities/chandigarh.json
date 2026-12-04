@@ -1,0 +1,109 @@
+{
+  "city_id": "chandigarh",
+  "name": "Chandigarh",
+  "state": "Chandigarh",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 30.733315,
+    "lon": 76.779418
+  },
+  "bounding_box": {
+    "min_lat": 30.65,
+    "min_lon": 76.68,
+    "max_lat": 30.82,
+    "max_lon": 76.88
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "chd_seg_01",
+      "name": "Madhya Marg Arterial Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 30.749,
+          "lon": 76.786
+        },
+        "end": {
+          "lat": 30.728,
+          "lon": 76.832
+        }
+      }
+    },
+    {
+      "segment_id": "chd_seg_02",
+      "name": "Dakshin Marg Major Axis",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 30.704,
+          "lon": 76.79
+        },
+        "end": {
+          "lat": 30.731,
+          "lon": 76.745
+        }
+      }
+    },
+    {
+      "segment_id": "chd_seg_03",
+      "name": "Himalaya Marg Sector 17 Spine",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 30.741,
+          "lon": 76.782
+        },
+        "end": {
+          "lat": 30.715,
+          "lon": 76.772
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "chd_tribune_chowk",
+      "name": "Tribune Chowk Dakshin Marg",
+      "lat": 30.704,
+      "lon": 76.79,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "chd_transport_chowk",
+      "name": "Transport Chowk Madhya Marg",
+      "lat": 30.722,
+      "lon": 76.804,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "chd_matka_chowk",
+      "name": "Matka Chowk Madhya Marg",
+      "lat": 30.749,
+      "lon": 76.786,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

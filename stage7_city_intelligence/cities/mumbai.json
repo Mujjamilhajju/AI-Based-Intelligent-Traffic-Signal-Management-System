@@ -1,0 +1,83 @@
+{
+  "city_id": "mumbai",
+  "name": "Mumbai",
+  "state": "Maharashtra",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 19.076090,
+    "lon": 72.877426
+  },
+  "bounding_box": {
+    "min_lat": 18.8900,
+    "min_lon": 72.7700,
+    "max_lat": 19.2900,
+    "max_lon": 72.9900
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": ["tomtom", "google_maps"],
+  "road_segments": [
+    {
+      "segment_id": "mumbai_seg_01",
+      "name": "Western Express Highway (Bandra to Andheri)",
+      "road_type": "highway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {"lat": 19.0600, "lon": 72.8430},
+        "end": {"lat": 19.1200, "lon": 72.8530}
+      }
+    },
+    {
+      "segment_id": "mumbai_seg_02",
+      "name": "Bandra-Kurla Complex (BKC) Connector",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {"lat": 19.0650, "lon": 72.8680},
+        "end": {"lat": 19.0520, "lon": 72.8850}
+      }
+    },
+    {
+      "segment_id": "mumbai_seg_03",
+      "name": "Eastern Express Highway (Chembur to Ghatkopar)",
+      "road_type": "highway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {"lat": 19.0580, "lon": 72.8990},
+        "end": {"lat": 19.0880, "lon": 72.9150}
+      }
+    },
+    {
+      "segment_id": "mumbai_seg_04",
+      "name": "SV Road (Santacruz to Khar)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {"lat": 19.0820, "lon": 72.8390},
+        "end": {"lat": 19.0710, "lon": 72.8370}
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "mumbai_bkc_junction",
+      "name": "BKC Kala Nagar Junction",
+      "lat": 19.0594,
+      "lon": 72.8510,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "mumbai_dadar_tt",
+      "name": "Dadar TT Circle",
+      "lat": 19.0180,
+      "lon": 72.8450,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "mumbai_haji_ali",
+      "name": "Haji Ali Junction",
+      "lat": 18.9780,
+      "lon": 72.8120,
+      "approaches": ["North", "South", "East", "West"]
+    }
+  ]
+}

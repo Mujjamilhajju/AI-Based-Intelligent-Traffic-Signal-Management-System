@@ -1,0 +1,39 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables & API credentials (keep template tracked)
+.env
+.env.*
+!.env.template
+
+# SQLite runtime database & WAL journals
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated runtime exports & temporary logs
+city_traffic_*.csv
+*.log
+*.tmp
+*.bak
+*.swp
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

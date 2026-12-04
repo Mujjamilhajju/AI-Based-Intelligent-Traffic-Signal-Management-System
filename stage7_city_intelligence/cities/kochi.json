@@ -1,0 +1,109 @@
+{
+  "city_id": "kochi",
+  "name": "Kochi",
+  "state": "Kerala",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 9.931233,
+    "lon": 76.267304
+  },
+  "bounding_box": {
+    "min_lat": 9.85,
+    "min_lon": 76.2,
+    "max_lat": 10.08,
+    "max_lon": 76.38
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "koc_seg_01",
+      "name": "Seaport-Airport Road Kakkanad Axis",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 10.015,
+          "lon": 76.354
+        },
+        "end": {
+          "lat": 9.965,
+          "lon": 76.345
+        }
+      }
+    },
+    {
+      "segment_id": "koc_seg_02",
+      "name": "Sahodaran Ayyappan (SA) Road",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {
+          "lat": 9.967,
+          "lon": 76.321
+        },
+        "end": {
+          "lat": 9.962,
+          "lon": 76.295
+        }
+      }
+    },
+    {
+      "segment_id": "koc_seg_03",
+      "name": "Edappally-Kaloor MG Road Arterial",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 10.024,
+          "lon": 76.308
+        },
+        "end": {
+          "lat": 9.988,
+          "lon": 76.291
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "koc_edappally",
+      "name": "Edappally Toll Bypass Junction",
+      "lat": 10.024,
+      "lon": 76.308,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "koc_vyttila",
+      "name": "Vyttila Mobility Hub Junction",
+      "lat": 9.967,
+      "lon": 76.321,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "koc_kundannoor",
+      "name": "Kundannoor Junction Maradu",
+      "lat": 9.935,
+      "lon": 76.319,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

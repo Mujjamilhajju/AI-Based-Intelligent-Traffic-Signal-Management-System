@@ -1,0 +1,83 @@
+{
+  "city_id": "delhi",
+  "name": "Delhi",
+  "state": "Delhi NCR",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 28.613939,
+    "lon": 77.209021
+  },
+  "bounding_box": {
+    "min_lat": 28.4000,
+    "min_lon": 76.8400,
+    "max_lat": 28.8800,
+    "max_lon": 77.3500
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": ["tomtom", "google_maps"],
+  "road_segments": [
+    {
+      "segment_id": "delhi_seg_01",
+      "name": "Ring Road (AIIMS to Dhaula Kuan)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {"lat": 28.5670, "lon": 77.2100},
+        "end": {"lat": 28.5920, "lon": 77.1610}
+      }
+    },
+    {
+      "segment_id": "delhi_seg_02",
+      "name": "Vikas Marg (ITO to Laxmi Nagar)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {"lat": 28.6300, "lon": 77.2480},
+        "end": {"lat": 28.6310, "lon": 77.2790}
+      }
+    },
+    {
+      "segment_id": "delhi_seg_03",
+      "name": "Delhi-Noida Direct (DND) Flyway",
+      "road_type": "highway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {"lat": 28.5830, "lon": 77.2600},
+        "end": {"lat": 28.5750, "lon": 77.3060}
+      }
+    },
+    {
+      "segment_id": "delhi_seg_04",
+      "name": "Mathura Road (Ashram Chowk to Badarpur)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {"lat": 28.5710, "lon": 77.2580},
+        "end": {"lat": 28.5080, "lon": 77.3000}
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "delhi_ito_chowk",
+      "name": "ITO Junction Bahadur Shah Zafar Marg",
+      "lat": 28.6290,
+      "lon": 77.2415,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "delhi_ashram_chowk",
+      "name": "Ashram Chowk Ring Road",
+      "lat": 28.5712,
+      "lon": 77.2582,
+      "approaches": ["North", "South", "East", "West"]
+    },
+    {
+      "intersection_id": "delhi_dhaula_kuan",
+      "name": "Dhaula Kuan Interchange",
+      "lat": 28.5925,
+      "lon": 77.1615,
+      "approaches": ["North", "South", "East", "West"]
+    }
+  ]
+}

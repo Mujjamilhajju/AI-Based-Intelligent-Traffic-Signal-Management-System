@@ -1,0 +1,276 @@
+/**
+ * india_globe.css
+ * ---------------
+ * Upgraded Visual Styling for CesiumJS 3D India Globe.
+ * Google Earth-grade clarity, natural oceanic & terrain contrast,
+ * clean floating controls, loading bar, and high-DPI label rendering.
+ */
+
+/* ── Cesium Viewport Container ── */
+.globe-viewport-container {
+  position: relative;
+  width: 100%;
+  height: 660px;
+  min-height: 550px;
+  background-color: #030712;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(56, 189, 248, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.globe-viewport-container.fullscreen-active {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  z-index: 999999 !important;
+  border-radius: 0 !important;
+  border: none !important;
+}
+
+#cesium-india-globe-target {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: radial-gradient(circle at center, #07152d 0%, #030712 100%);
+  cursor: grab;
+  will-change: transform;
+  transform: translateZ(0);
+}
+
+#cesium-india-globe-target canvas {
+  will-change: transform;
+  transform: translateZ(0);
+  image-rendering: -webkit-optimize-contrast;
+}
+
+#cesium-india-globe-target:active {
+  cursor: grabbing;
+}
+
+/* Hide default Cesium credit & unneeded toolbar overlays cleanly */
+.cesium-widget-credits,
+.cesium-viewer-toolbar,
+.cesium-viewer-animationContainer,
+.cesium-viewer-timelineContainer,
+.cesium-viewer-bottomContainer {
+  display: none !important;
+}
+
+.cesium-viewer {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+}
+
+/* ── Top-Left Floating HUD Badge ── */
+.globe-hud-overlay {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.globe-hud-badge {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  background: rgba(11, 20, 38, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-radius: 9999px;
+  color: #38bdf8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.globe-pulse-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background-color: #00f0ff;
+  box-shadow: 0 0 10px #00f0ff;
+  animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.85); }
+}
+
+/* ── Progress Loading Indicator (Top Bar) ── */
+.globe-loading-bar-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: transparent;
+  z-index: 40;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.globe-loading-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #38bdf8, #00f0ff, #10b981);
+  box-shadow: 0 0 10px #00f0ff;
+  transition: width 0.3s ease, opacity 0.5s ease;
+}
+
+/* ── Floating Controls Toolbar (Top-Right) ── */
+.globe-controls-toolbar {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  pointer-events: auto;
+}
+
+.globe-control-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: rgba(11, 20, 38, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 0.75rem;
+  color: #94a3b8;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}
+
+.globe-control-btn:hover {
+  background: rgba(14, 165, 233, 0.25);
+  border-color: #38bdf8;
+  color: #00f0ff;
+  transform: translateY(-1px);
+  box-shadow: 0 0 16px rgba(0, 240, 255, 0.4);
+}
+
+.globe-control-btn.active {
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #38bdf8;
+  box-shadow: 0 0 20px rgba(14, 165, 233, 0.6);
+}
+
+/* ── Floating City Selector Strip (Bottom-Center) ── */
+.globe-cities-strip {
+  position: absolute;
+  bottom: 3.25rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  background: rgba(7, 13, 24, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  border-radius: 9999px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7), 0 0 20px rgba(0, 240, 255, 0.1);
+  max-width: 94%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.globe-cities-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.globe-city-pill {
+  padding: 0.32rem 0.8rem;
+  border-radius: 9999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #cbd5e1;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.globe-city-pill:hover {
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.globe-city-pill.active {
+  color: #030712;
+  background: #00f0ff;
+  font-weight: 700;
+  box-shadow: 0 0 14px #00f0ff;
+  border-color: #00f0ff;
+}
+
+/* ── Selected City Info Card (Bottom-Left) ── */
+.globe-city-card {
+  position: absolute;
+  bottom: 3.25rem;
+  left: 1rem;
+  z-index: 25;
+  width: 290px;
+  padding: 0.9rem 1.1rem;
+  background: rgba(11, 20, 38, 0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  border-radius: 1rem;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.8), 0 0 25px rgba(56, 189, 248, 0.18);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  display: none;
+}
+
+.globe-city-card.visible {
+  display: block;
+  animation: slide-up 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── Bottom Status Bar ── */
+.globe-status-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 15;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.45rem 1.25rem;
+  background: rgba(5, 11, 20, 0.88);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(30, 41, 59, 0.8);
+  font-size: 0.68rem;
+  color: #64748b;
+  font-family: 'JetBrains Mono', monospace;
+}

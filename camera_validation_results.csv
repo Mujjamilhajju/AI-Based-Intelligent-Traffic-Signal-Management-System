@@ -1,0 +1,11 @@
+# SMART TRAFFIC SIGNAL CONTROL - COMPUTER VISION VALIDATION REPORT
+# Metric,Value,Formula / Description
+Precision,1.0000,TP / (TP + FP)
+Recall,1.0000,TP / (TP + FN)
+F1_Score,1.0000,2 * (P * R) / (P + R)
+Mean_Absolute_Counting_Error,0.00,|Predicted - Actual|
+True_Positives,1,Correctly detected vehicles (IoU >= 0.5)
+False_Positives,0,Spurious / background detections
+False_Negatives,0,Missed vehicles
+Average_Latency_MS,12.50 ms,Per-frame inference latency
+Average_Processing_FPS,29.8,End-to-end processing throughput

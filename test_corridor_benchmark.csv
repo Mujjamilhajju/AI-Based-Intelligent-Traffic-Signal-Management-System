@@ -1,0 +1,9 @@
+# SMART TRAFFIC SIGNAL CONTROL - MULTI-INTERSECTION ARTERIAL BENCHMARK
+# Project: B.Tech Cyber-Physical Systems (Student: Mujjamil Hajju)
+"# Corridor: 3 Intersections (300m Link, 50 km/h Design Speed)"
+
+Seed,Control_Mode,Completed_Trips,Mean_Transit_Delay_Sec,P95_Delay_Sec,Total_Stops,Mean_Stops_Per_Veh,Platoon_Progression_Pct,Throughput_VPH
+42,Independent (Decentralized),2,69.25,70.0,4,2.0,0.0,90.0
+42,Coordinated (Green Wave),7,28.0,55.0,0,0.0,100.0,315.0
+99,Independent (Decentralized),0,0.0,0.0,0,0.0,0.0,0.0
+99,Coordinated (Green Wave),7,28.0,55.0,0,0.0,100.0,315.0

@@ -1,0 +1,109 @@
+{
+  "city_id": "jaipur",
+  "name": "Jaipur",
+  "state": "Rajasthan",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 26.912434,
+    "lon": 75.787271
+  },
+  "bounding_box": {
+    "min_lat": 26.78,
+    "min_lon": 75.68,
+    "max_lat": 27.05,
+    "max_lon": 75.92
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "jai_seg_01",
+      "name": "Jawaharlal Nehru (JLN) Marg",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 26.877,
+          "lon": 75.808
+        },
+        "end": {
+          "lat": 26.835,
+          "lon": 75.804
+        }
+      }
+    },
+    {
+      "segment_id": "jai_seg_02",
+      "name": "Tonk Road Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 26.892,
+          "lon": 75.798
+        },
+        "end": {
+          "lat": 26.82,
+          "lon": 75.805
+        }
+      }
+    },
+    {
+      "segment_id": "jai_seg_03",
+      "name": "Ajmer Road Arterial",
+      "road_type": "highway",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 26.8833,
+          "lon": 75.7333
+        },
+        "end": {
+          "lat": 26.901,
+          "lon": 75.772
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "jai_ajmeri_gate",
+      "name": "Ajmeri Gate Chauraha",
+      "lat": 26.9168,
+      "lon": 75.8202,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "jai_ots_junction",
+      "name": "OTS Junction JLN Marg",
+      "lat": 26.877,
+      "lon": 75.808,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "jai_200ft_bypass",
+      "name": "200 Feet Bypass Ajmer Road",
+      "lat": 26.8833,
+      "lon": 75.7333,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

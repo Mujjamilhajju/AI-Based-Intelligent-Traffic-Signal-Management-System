@@ -1,0 +1,109 @@
+{
+  "city_id": "ahmedabad",
+  "name": "Ahmedabad",
+  "state": "Gujarat",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 23.022505,
+    "lon": 72.571362
+  },
+  "bounding_box": {
+    "min_lat": 22.9,
+    "min_lon": 72.45,
+    "max_lat": 23.15,
+    "max_lon": 72.7
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "amd_seg_01",
+      "name": "Sarkhej-Gandhinagar (SG) Highway",
+      "road_type": "highway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {
+          "lat": 23.0284,
+          "lon": 72.5068
+        },
+        "end": {
+          "lat": 23.112,
+          "lon": 72.535
+        }
+      }
+    },
+    {
+      "segment_id": "amd_seg_02",
+      "name": "Ashram Road Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {
+          "lat": 23.0416,
+          "lon": 72.5711
+        },
+        "end": {
+          "lat": 23.011,
+          "lon": 72.573
+        }
+      }
+    },
+    {
+      "segment_id": "amd_seg_03",
+      "name": "132 Feet Ring Road",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 23.048,
+          "lon": 72.535
+        },
+        "end": {
+          "lat": 23.018,
+          "lon": 72.532
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "amd_iskcon",
+      "name": "ISKCON Cross Road SG Highway",
+      "lat": 23.0284,
+      "lon": 72.5068,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "amd_pakwan",
+      "name": "Pakwan Cross Road Bodakdev",
+      "lat": 23.0378,
+      "lon": 72.5126,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "amd_income_tax",
+      "name": "Income Tax Circle Ashram Road",
+      "lat": 23.0416,
+      "lon": 72.5711,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

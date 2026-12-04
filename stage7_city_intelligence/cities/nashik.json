@@ -1,0 +1,109 @@
+{
+  "city_id": "nashik",
+  "name": "Nashik",
+  "state": "Maharashtra",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 19.997453,
+    "lon": 73.789802
+  },
+  "bounding_box": {
+    "min_lat": 19.9,
+    "min_lon": 73.68,
+    "max_lat": 20.1,
+    "max_lon": 73.88
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "nsk_seg_01",
+      "name": "Mumbai-Agra Highway (NH-3) Nashik Pass",
+      "road_type": "highway",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 19.986,
+          "lon": 73.799
+        },
+        "end": {
+          "lat": 19.951,
+          "lon": 73.778
+        }
+      }
+    },
+    {
+      "segment_id": "nsk_seg_02",
+      "name": "Trimbak Road Arterial",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {
+          "lat": 19.998,
+          "lon": 73.783
+        },
+        "end": {
+          "lat": 19.975,
+          "lon": 73.732
+        }
+      }
+    },
+    {
+      "segment_id": "nsk_seg_03",
+      "name": "Gangapur Road Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {
+          "lat": 20.0035,
+          "lon": 73.7875
+        },
+        "end": {
+          "lat": 20.021,
+          "lon": 73.745
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "nsk_dwarka",
+      "name": "Dwarka Circle NH-3",
+      "lat": 19.986,
+      "lon": 73.799,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "nsk_cbs",
+      "name": "CBS Circle Trimbak Naka",
+      "lat": 19.998,
+      "lon": 73.783,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "nsk_ashok_stambh",
+      "name": "Ashok Stambh Chowk",
+      "lat": 20.0035,
+      "lon": 73.7875,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

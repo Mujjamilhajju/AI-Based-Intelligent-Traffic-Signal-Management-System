@@ -1,0 +1,109 @@
+{
+  "city_id": "visakhapatnam",
+  "name": "Visakhapatnam",
+  "state": "Andhra Pradesh",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 17.686816,
+    "lon": 83.218482
+  },
+  "bounding_box": {
+    "min_lat": 17.6,
+    "min_lon": 83.1,
+    "max_lat": 17.85,
+    "max_lon": 83.38
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "viz_seg_01",
+      "name": "Beach Road Coastal Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 17.7215,
+          "lon": 83.3175
+        },
+        "end": {
+          "lat": 17.765,
+          "lon": 83.355
+        }
+      }
+    },
+    {
+      "segment_id": "viz_seg_02",
+      "name": "NH-16 City Arterial (Gajuwaka to Maddilapalem)",
+      "road_type": "highway",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 17.734,
+          "lon": 83.327
+        },
+        "end": {
+          "lat": 17.692,
+          "lon": 83.205
+        }
+      }
+    },
+    {
+      "segment_id": "viz_seg_03",
+      "name": "Dwaraka Nagar Commercial Spine",
+      "road_type": "arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {
+          "lat": 17.721,
+          "lon": 83.305
+        },
+        "end": {
+          "lat": 17.729,
+          "lon": 83.315
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "viz_rtc_complex",
+      "name": "RTC Complex Junction",
+      "lat": 17.721,
+      "lon": 83.305,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "viz_maddilapalem",
+      "name": "Maddilapalem Junction NH-16",
+      "lat": 17.734,
+      "lon": 83.327,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "viz_siripuram",
+      "name": "Siripuram Junction Andhra University",
+      "lat": 17.7215,
+      "lon": 83.3175,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "city_id": "chennai",
+  "name": "Chennai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 13.08268,
+    "lon": 80.270718
+  },
+  "bounding_box": {
+    "min_lat": 12.9,
+    "min_lon": 80.1,
+    "max_lat": 13.25,
+    "max_lon": 80.35
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "chn_seg_01",
+      "name": "Rajiv Gandhi IT Expressway (OMR)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 12.9892,
+          "lon": 80.2483
+        },
+        "end": {
+          "lat": 12.915,
+          "lon": 80.228
+        }
+      }
+    },
+    {
+      "segment_id": "chn_seg_02",
+      "name": "Anna Salai (Mount Road)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 13.052,
+          "lon": 80.2505
+        },
+        "end": {
+          "lat": 13.011,
+          "lon": 80.215
+        }
+      }
+    },
+    {
+      "segment_id": "chn_seg_03",
+      "name": "Inner Ring Road (Jawaharlal Nehru Salai)",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 13.0067,
+          "lon": 80.2033
+        },
+        "end": {
+          "lat": 13.072,
+          "lon": 80.208
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "chn_kathipara",
+      "name": "Kathipara Grade Separator",
+      "lat": 13.0067,
+      "lon": 80.2033,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "chn_gemini",
+      "name": "Gemini Flyover Anna Salai",
+      "lat": 13.052,
+      "lon": 80.2505,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "chn_tidel",
+      "name": "Tidel Park Junction OMR",
+      "lat": 12.9892,
+      "lon": 80.2483,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

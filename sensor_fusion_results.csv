@@ -1,0 +1,15 @@
+Scenario,True_N,True_E,True_S,True_W,Fused_N,Fused_E,Fused_S,Fused_W,MAE,RMSE,Latency_ms,Global_Confidence_Pct,Confidence_Class,Rec_Green_N,Rec_Green_E,Rec_Green_S,Rec_Green_W,Fallback_Active,Priority_Direction
+1_Normal_Traffic,5,6,4,5,5,6,4,5,0.0,0.0,0.126,97.1,HIGH,11.7,13.0,10.3,11.7,False,East
+2_Missing_Sensor_Readings,8,10,7,9,7,9,7,8,0.75,0.87,0.086,92.6,HIGH,14.3,17.0,14.3,15.7,False,East
+3_Camera_Disconnection,12,14,11,13,11,13,11,13,0.5,0.71,0.069,67.5,MEDIUM,19.7,22.3,19.7,22.3,False,East
+4_Sensor_Disconnection_ILD,7,9,8,6,8,10,9,7,1.0,1.0,0.076,92.8,HIGH,15.7,18.3,17.0,14.3,False,East
+5_Multiple_Sensor_Failures,10,12,11,14,9,11,11,12,1.0,1.22,0.065,50.3,MEDIUM,17.0,19.7,19.7,8.0,True,West
+6_Conflicting_Readings,6,7,6,8,7,8,7,8,0.75,0.87,0.064,55.1,MEDIUM,14.3,8.0,8.0,15.7,True,East
+7_Delayed_Stale_Readings,5,5,5,5,5,5,5,6,0.25,0.5,0.043,32.2,LOW,8.0,8.0,8.0,8.0,True,West
+8_Heavy_Traffic,24,28,22,26,21,24,20,21,3.5,3.67,0.084,92.0,HIGH,25.0,25.0,25.0,25.0,False,East
+9_Low_Traffic,1,2,0,1,4,5,3,4,3.0,3.0,0.069,97.7,HIGH,10.3,11.7,9.0,10.3,False,East
+10_Asymmetric_Traffic,2,25,4,18,3,24,4,16,1.0,1.22,0.099,92.7,HIGH,9.0,25.0,10.3,25.0,False,East
+11_Low_Confidence_Fallback,10,10,10,10,10,11,9,12,1.0,1.22,0.054,30.9,LOW,8.0,8.0,8.0,8.0,True,West
+12_Signal_Timing_Limits,0,35,12,5,1,29,11,6,2.25,3.12,0.062,95.1,HIGH,6.3,25.0,19.7,13.0,False,East
+13_Emergency_Preemption,6,8,5,7,5,11,6,7,1.25,1.66,0.05,97.4,HIGH,11.7,25.0,13.0,14.3,False,East
+14_Pedestrian_Safety_Constraints,0,0,1,0,1,2,2,1,1.25,1.32,0.039,97.8,HIGH,6.3,7.7,7.7,6.3,False,East

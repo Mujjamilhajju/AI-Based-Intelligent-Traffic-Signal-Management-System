@@ -1,0 +1,109 @@
+{
+  "city_id": "surat",
+  "name": "Surat",
+  "state": "Gujarat",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 21.17024,
+    "lon": 72.831061
+  },
+  "bounding_box": {
+    "min_lat": 21.05,
+    "min_lon": 72.7,
+    "max_lat": 21.3,
+    "max_lon": 72.95
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "srt_seg_01",
+      "name": "Ring Road Surat Textile Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 21.177,
+          "lon": 72.818
+        },
+        "end": {
+          "lat": 21.196,
+          "lon": 72.843
+        }
+      }
+    },
+    {
+      "segment_id": "srt_seg_02",
+      "name": "Dumas Road Airport Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 21.183,
+          "lon": 72.808
+        },
+        "end": {
+          "lat": 21.135,
+          "lon": 72.748
+        }
+      }
+    },
+    {
+      "segment_id": "srt_seg_03",
+      "name": "Varachha Main Road Diamond Market",
+      "road_type": "arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {
+          "lat": 21.212,
+          "lon": 72.855
+        },
+        "end": {
+          "lat": 21.228,
+          "lon": 72.885
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "srt_majura_gate",
+      "name": "Majura Gate Junction",
+      "lat": 21.177,
+      "lon": 72.818,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "srt_athwa_gate",
+      "name": "Athwa Gate Chowk",
+      "lat": 21.183,
+      "lon": 72.808,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "srt_sahara_darwaja",
+      "name": "Sahara Darwaja Ring Road",
+      "lat": 21.196,
+      "lon": 72.843,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "city_id": "lucknow",
+  "name": "Lucknow",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 26.846709,
+    "lon": 80.946159
+  },
+  "bounding_box": {
+    "min_lat": 26.72,
+    "min_lon": 80.82,
+    "max_lat": 26.98,
+    "max_lon": 81.08
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "lko_seg_01",
+      "name": "Amar Shaheed Path",
+      "road_type": "expressway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {
+          "lat": 26.808,
+          "lon": 81.012
+        },
+        "end": {
+          "lat": 26.852,
+          "lon": 81.031
+        }
+      }
+    },
+    {
+      "segment_id": "lko_seg_02",
+      "name": "Mahatma Gandhi Marg Hazratganj",
+      "road_type": "arterial",
+      "speed_limit_kmh": 40,
+      "coordinates": {
+        "start": {
+          "lat": 26.853,
+          "lon": 80.943
+        },
+        "end": {
+          "lat": 26.848,
+          "lon": 80.932
+        }
+      }
+    },
+    {
+      "segment_id": "lko_seg_03",
+      "name": "Faizabad Road Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 26.87,
+          "lon": 80.995
+        },
+        "end": {
+          "lat": 26.885,
+          "lon": 81.045
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "lko_hazratganj",
+      "name": "Hazratganj Chauraha",
+      "lat": 26.853,
+      "lon": 80.943,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "lko_polytechnic",
+      "name": "Polytechnic Chauraha Gomti Nagar",
+      "lat": 26.87,
+      "lon": 80.995,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "lko_kamta",
+      "name": "Kamta Chauraha Shaheed Path",
+      "lat": 26.876,
+      "lon": 81.025,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

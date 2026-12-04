@@ -1,0 +1,109 @@
+{
+  "city_id": "indore",
+  "name": "Indore",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 22.719569,
+    "lon": 75.857726
+  },
+  "bounding_box": {
+    "min_lat": 22.62,
+    "min_lon": 75.75,
+    "max_lat": 22.82,
+    "max_lon": 75.98
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "ind_seg_01",
+      "name": "AB Road BRTS Corridor",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 22.724,
+          "lon": 75.884
+        },
+        "end": {
+          "lat": 22.753,
+          "lon": 75.894
+        }
+      }
+    },
+    {
+      "segment_id": "ind_seg_02",
+      "name": "Indore Ring Road",
+      "road_type": "arterial",
+      "speed_limit_kmh": 60,
+      "coordinates": {
+        "start": {
+          "lat": 22.715,
+          "lon": 75.912
+        },
+        "end": {
+          "lat": 22.678,
+          "lon": 75.875
+        }
+      }
+    },
+    {
+      "segment_id": "ind_seg_03",
+      "name": "Super Corridor TCS-Infosys Axis",
+      "road_type": "highway",
+      "speed_limit_kmh": 70,
+      "coordinates": {
+        "start": {
+          "lat": 22.775,
+          "lon": 75.835
+        },
+        "end": {
+          "lat": 22.812,
+          "lon": 75.805
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "ind_palasia",
+      "name": "Palasia Square AB Road",
+      "lat": 22.724,
+      "lon": 75.884,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "ind_vijay_nagar",
+      "name": "Vijay Nagar Square",
+      "lat": 22.753,
+      "lon": 75.894,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "ind_bhawarkua",
+      "name": "Bhawarkua Square University Road",
+      "lat": 22.689,
+      "lon": 75.865,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}

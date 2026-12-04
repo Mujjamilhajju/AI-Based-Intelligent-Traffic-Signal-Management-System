@@ -1,0 +1,124 @@
+# Cyber-Physical Systems (CPS) Smart Traffic Signal Control Platform
+# Research Performance Validation Battery — Raw Trial Logs
+# Date: 2026-11-02 18:50:32 | Trials: 120
+mode,scenario,seed,vehicles_passed,mean_wait_sec,median_wait_sec,w95_wait_sec,max_queue,avg_queue,throughput_vph,emergency_delay_sec
+Fixed-Time,Normal Traffic,101,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,101,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,138,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,138,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,175,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,175,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,212,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,212,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,249,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,249,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,286,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,286,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,323,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,323,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,360,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,360,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,397,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,397,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Normal Traffic,434,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Adaptive (CPS),Normal Traffic,434,136,0.0,0.0,0.0,0,0.0,6528.0,0.0
+Fixed-Time,Rush Hour,101,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,101,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,138,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,138,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,175,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,175,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,212,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,212,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,249,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,249,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,286,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,286,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,323,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,323,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,360,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,360,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Rush Hour,397,268,0.0,0.0,0.0,0,0.0,12864.0,0.0
+Adaptive (CPS),Rush Hour,397,268,0.0,0.0,0.0,0,0.0,12864.0,0.0
+Fixed-Time,Rush Hour,434,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Adaptive (CPS),Rush Hour,434,267,0.0,0.0,0.0,0,0.0,12816.0,0.0
+Fixed-Time,Low Traffic,101,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,101,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,138,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,138,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,175,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,175,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,212,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,212,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,249,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,249,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,286,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,286,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,323,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,323,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,360,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,360,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,397,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,397,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Low Traffic,434,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Adaptive (CPS),Low Traffic,434,51,0.0,0.0,0.0,0,0.0,2448.0,0.0
+Fixed-Time,Emergency Corridor,101,249,0.0,0.0,0.0,0,0.0,11952.0,0.0
+Adaptive (CPS),Emergency Corridor,101,249,0.0,0.0,0.0,0,0.0,11952.0,0.0
+Fixed-Time,Emergency Corridor,138,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,138,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,175,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,175,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,212,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,212,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,249,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,249,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,286,250,0.0,0.0,0.0,0,0.0,12000.0,0.0
+Adaptive (CPS),Emergency Corridor,286,250,0.0,0.0,0.0,0,0.0,12000.0,0.0
+Fixed-Time,Emergency Corridor,323,249,0.0,0.0,0.0,0,0.0,11952.0,0.0
+Adaptive (CPS),Emergency Corridor,323,249,0.0,0.0,0.0,0,0.0,11952.0,0.0
+Fixed-Time,Emergency Corridor,360,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,360,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,397,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,397,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Emergency Corridor,434,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Adaptive (CPS),Emergency Corridor,434,248,0.0,0.0,0.0,0,0.0,11904.0,0.0
+Fixed-Time,Road Closure (West Blocked),101,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),101,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),138,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),138,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),175,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),175,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),212,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),212,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),249,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),249,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),286,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),286,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),323,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),323,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),360,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),360,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),397,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),397,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Road Closure (West Blocked),434,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Adaptive (CPS),Road Closure (West Blocked),434,162,0.0,0.0,0.0,0,0.0,7776.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),101,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),101,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),138,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),138,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),175,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),175,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),212,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),212,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),249,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),249,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),286,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),286,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),323,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),323,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),360,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),360,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),397,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),397,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Fixed-Time,Sensor Failure (Hardware Fault),434,200,0.0,0.0,0.0,0,0.0,9600.0,0.0
+Adaptive (CPS),Sensor Failure (Hardware Fault),434,200,0.0,0.0,0.0,0,0.0,9600.0,0.0

@@ -1,0 +1,109 @@
+{
+  "city_id": "bhopal",
+  "name": "Bhopal",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "center_coordinates": {
+    "lat": 23.259933,
+    "lon": 77.412615
+  },
+  "bounding_box": {
+    "min_lat": 23.15,
+    "min_lon": 77.3,
+    "max_lat": 23.38,
+    "max_lon": 77.52
+  },
+  "collection_interval_seconds": 120,
+  "enabled_providers": [
+    "tomtom",
+    "google_maps"
+  ],
+  "road_segments": [
+    {
+      "segment_id": "bpl_seg_01",
+      "name": "Hoshangabad Road Commercial Axis",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 23.232,
+          "lon": 77.432
+        },
+        "end": {
+          "lat": 23.175,
+          "lon": 77.458
+        }
+      }
+    },
+    {
+      "segment_id": "bpl_seg_02",
+      "name": "VIP Road Upper Lake Drive",
+      "road_type": "arterial",
+      "speed_limit_kmh": 50,
+      "coordinates": {
+        "start": {
+          "lat": 23.242,
+          "lon": 77.404
+        },
+        "end": {
+          "lat": 23.265,
+          "lon": 77.375
+        }
+      }
+    },
+    {
+      "segment_id": "bpl_seg_03",
+      "name": "Link Road No. 1 Shivaji Nagar",
+      "road_type": "arterial",
+      "speed_limit_kmh": 45,
+      "coordinates": {
+        "start": {
+          "lat": 23.235,
+          "lon": 77.436
+        },
+        "end": {
+          "lat": 23.218,
+          "lon": 77.418
+        }
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "intersection_id": "bpl_board_office",
+      "name": "Board Office Square MP Nagar",
+      "lat": 23.232,
+      "lon": 77.432,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "bpl_roshanpura",
+      "name": "Roshanpura Square New Market",
+      "lat": 23.242,
+      "lon": 77.404,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    },
+    {
+      "intersection_id": "bpl_jyoti_talkies",
+      "name": "Jyoti Talkies Square Zone-I",
+      "lat": 23.235,
+      "lon": 77.436,
+      "approaches": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ]
+    }
+  ]
+}
